@@ -1,6 +1,6 @@
-VERSION=5.3.0
-BUILD=20261114
+VERSION=5.3.1
+BUILD=20261202
 DOWNLOAD=https://raw.githubusercontent.com/Jerry4709/nonfarm-new/main/NonfarmRich_v3.ex5
-CHANGELOG=v5.3.0: license retry when offline at load, margin-based lot fit on No money, market orders sent blocking (no 3s async wait), Price Track always stops before news, ExpectedMode guard, NO ORDER OPENED alert + retry, SL_EquityPct, trailing/price-track throttling, Request FAILED log, HTTP timeouts
-SHA256=f359bd4dbbc59fbc9144651ea33da13d12321b6b1efde8dc7b67ea5b41b1a5f9
-SIG=9f404553cc72f0b7ba8b07efff6e069473f2ca9643e67f79708de0f06f7b8bf9
+CHANGELOG=v5.3.1: convert Cent (USC) account PnL to USD (/100) for Portal Dashboard
+SHA256=db91f4f12f85bf5fe0bb0441de3a888841d886c8d8e1eb97d333dbea5c3dc0e8
+SIG=3f2e6bd8bb99a08bbd40df523aa22a77a0cd418871b299f4986605189f83aa21
