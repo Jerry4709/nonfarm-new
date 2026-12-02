@@ -1,5 +1,5 @@
-VERSION=1.1.0
-BUILD=20261202
+VERSION=1.1.1
+BUILD=202612022
 DOWNLOAD=https://raw.githubusercontent.com/Jerry4709/nonfarm-new/main/NonfarmDaily.ex5
-CHANGELOG=NonfarmDaily 1.1.0: support 24-hour time format (00:00-24:00) and overnight windows
-SHA256=3774e41c7304a173e8a699ad859e9ab3632c6981becf5a1121eab5800a884cbc
+CHANGELOG=NonfarmDaily 1.1.1: support Cent accounts (auto-scale MaxLot x100 on USC/Cent) and 24-hour windows
+SHA256=6f9f0966914776058c481b98053bdec698c656990927b77d24ec5dcb8d41c882
