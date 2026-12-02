@@ -1,5 +1,5 @@
-VERSION=1.2.0
-BUILD=202612023
+VERSION=1.2.1
+BUILD=202612024
 DOWNLOAD=https://raw.githubusercontent.com/Jerry4709/nonfarm-new/main/NonfarmDaily.ex5
-CHANGELOG=NonfarmDaily 1.2.0: chart UI panel showing BUY/SELL mode, Reset/Pull Sheet button, Cent account MaxLot x100, and 24-hour windows
-SHA256=df2330d6d15cc7ecf832d73d4d9cb4666a30f42428c1ea66ca4c951901122d21
+CHANGELOG=NonfarmDaily 1.2.1: fix exact-minute window (ws==we waits until ws), Reset button clears done-today when idle
+SHA256=d411ea52ccdfe300fc04b82077d6a32172f4f3d4b0bb6b24c733b91c8fdaee4d
